@@ -10,28 +10,56 @@ Directorio: `FHN-comparacion/`
 
 - `FHN_comparacion_Definicion.py`: definición del modelo y funciones auxiliares.
 - `FHN_comparacion_Simulacion.ipynb`: cuaderno de Jupyter para el análisis y la comparación de los modelos FHN-Basal y FHN-Cortisol.
+### 2. Modelo HH-Cortisol
 
-### 2. Modelo HH-Barrett
+Directorio: `HH-cortisol/`
 
-Directorio previsto: `HH-Barrett-Simulacion/`
-
-En este directorio se incorporarán los archivos de definición y simulación correspondientes al modelo HH-Barrett.
+- `HH_cortisol_Definicion.py`: definición del modelo Hodgkin-Huxley modificado de acuerdo con el planteamiento de Barrett y funciones auxiliares.
+- `HH_cortisol_Simulacion.ipynb`: cuaderno de Jupyter para ejecutar las simulaciones y realizar los análisis numéricos correspondientes.
+- `imagenes/`: directorio destinado al almacenamiento de las figuras generadas durante las simulaciones.
 
 ## Requisitos
 
-El código utiliza Python y bibliotecas científicas. Las dependencias y sus versiones se documentarán una vez comprobado el entorno de ejecución.
+Los códigos de este repositorio están desarrollados en Python y utilizan bibliotecas de cómputo científico, análisis numérico y visualización de datos.
 
-Algunas figuras pueden requerir una instalación de LaTeX para su representación mediante Matplotlib.
+Entre las principales bibliotecas utilizadas se encuentran:
+
+- **NumPy:** operaciones numéricas y manejo de arreglos.
+- **SciPy:** herramientas de cálculo científico y análisis numérico.
+- **Matplotlib:** generación y visualización de gráficas.
+- **Pandas:** organización y manipulación de datos.
+- **Jupyter Notebook:** ejecución interactiva de los análisis y simulaciones.
+
+Se recomienda utilizar un entorno virtual de Python para instalar y administrar las dependencias de manera independiente.
+
+Algunas representaciones gráficas pueden requerir una instalación externa de LaTeX, dependiendo de la configuración seleccionada en los cuadernos de simulación. Cuando se deshabilita esta opción, Matplotlib utiliza su propio motor de representación matemática (_MathText_).
 
 ## Ejecución
 
-Las instrucciones específicas para instalar las dependencias y ejecutar los cuadernos se añadirán después de comprobar su funcionamiento en un entorno limpio.
+Para utilizar los códigos de este repositorio, se recomienda seguir el siguiente procedimiento:
+
+1. Clonar el repositorio en el equipo local:
+```
+git clone https://github.com/FernandoAcosta10/Simulaciones-FHN-comparacion.git
+```
+2. Acceder al directorio del proyecto:
+``` 
+cd Simulaciones-FHN-comparacion
+```
+3. Instalar las bibliotecas necesarias para ejecutar las simulaciones.
+4. Abrir el cuaderno de Jupyter correspondiente al modelo que se desea estudiar.
+5. Ejecutar las celdas del cuaderno en orden para reproducir los análisis numéricos y generar las figuras correspondientes.
+
+Los archivos de definición de los modelos contienen las ecuaciones, parámetros y funciones auxiliares utilizadas por los respectivos cuadernos de simulación.
 
 ## Reproducibilidad
 
-El objetivo de este repositorio es facilitar la consulta del código y la reproducción de los análisis numéricos presentados en la tesis. Los resultados deben interpretarse de acuerdo con las ecuaciones, los parámetros y las condiciones iniciales especificados en cada simulación.
+El objetivo de este repositorio es facilitar la consulta del código y la reproducción de los análisis numéricos presentados en la tesis.
+
+Para favorecer la reproducibilidad, se incluyen los archivos de definición de los modelos y los cuadernos de Jupyter empleados en las simulaciones. Los resultados obtenidos dependen de las ecuaciones, los parámetros, las condiciones iniciales y las configuraciones numéricas especificadas en cada implementación.
+
+Se recomienda conservar las versiones de las bibliotecas utilizadas y las configuraciones de ejecución para facilitar la comparación de resultados.
 
 ## Estado del proyecto
 
-En preparación. La estructura, las dependencias y las instrucciones de ejecución están sujetas a revisión.
-
+Repositorio desarrollado en el contexto de un trabajo de investigación académica. Contiene implementaciones numéricas de modelos de excitabilidad neuronal y sus modificaciones bajo distintas condiciones fisiológicas.
